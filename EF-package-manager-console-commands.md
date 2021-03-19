@@ -3,7 +3,7 @@ Heres a list of some commonly used commands for entity framework inside the pack
 ### Prerequisites
 * Microsoft.EntityFrameworkCore.Tools nuget package
 * Package Manager Console open
-* Select the default project to be where the derived DbContext class exists in our case the name is RecipeContext and exists inside the .Bl.Dl project
+* Select the default project to be where the derived DbContext class exists in our case the name is RecipeContext and exists inside the .BL.DL project
 
 ### Commands
 * `add-migration` : adds a new migration which is just a blueprint of how the database will look like after any changes made to the Dbcontext class/dbsets

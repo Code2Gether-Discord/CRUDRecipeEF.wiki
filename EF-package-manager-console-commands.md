@@ -1,4 +1,4 @@
-Heres a list of some commonly used commands for entity framework inside the package manager console when using the package 
+Heres a list of some commonly used commands for entity framework inside the package manager console when using the package Microsoft.EntityFrameworkCore.Tools
 
 ### Prerequisites
 * Microsoft.EntityFrameworkCore.Tools nuget package
